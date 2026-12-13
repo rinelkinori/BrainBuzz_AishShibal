@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | BrainBuzz</title>
+    <link rel="icon" href="images/logo.svg" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html"
+          ><img
+            src="images/logo.svg"
+            alt=""
+            width="34"
+            height="34"
+            class="me-2"
+          />BrainBuzz</a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Toggle menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="quiz.html">Play Quiz</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="about.html"
+                >About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="container py-4" style="max-width: 900px">
+      <h1>About BrainBuzz</h1>
+      <section class="my-4">
+        <h2 class="h4">Project rationale</h2>
+        <p>
+          Filipino internet users aged 16 to 64 spend an average of 8 hours and
+          52 minutes online daily, the highest among 17 surveyed countries and
+          well above the global average of 6 hours and 38 minutes (Meltwater
+          &amp; We Are Social, 2025). For IT students, much of this time goes to
+          passive browsing instead of productive learning, even though HTML is
+          the foundation of web development.
+        </p>
+        <p>
+          Many students struggle with HTML basics because they read notes
+          without enough practice. BrainBuzz focuses on three topics, gives
+          instant feedback, and runs in any browser for free. Game-based
+          learning improves critical thinking compared to traditional
+          instruction (Mao et al., 2022), and the testing effect shows that
+          quizzes strengthen memory more than rereading (Pastötter &amp; Bäuml,
+          2014).
+        </p>
+      </section>
+      <section class="my-4">
+        <h2 class="h4">Features</h2>
+        <ul>
+          <li>
+            <strong>Timer and scoring:</strong> 20-second countdown, running
+            score, and instant feedback.
+          </li>
+          <li>
+            <strong>Best score per topic:</strong> saved in the browser's
+            LocalStorage.
+          </li>
+          <li>
+            <strong>Clear scores:</strong> one button resets all saved scores.
+          </li>
+          <li>
+            <strong>Retry:</strong> retake any quiz as many times as you like.
+          </li>
+          <li>
+            <strong>Responsive design:</strong> works on phones, tablets, and
+            computers.
+          </li>
+        </ul>
+      </section>
+      <section class="my-4">
+        <h2 class="h4">Technologies used</h2>
+        <div class="table-responsive">
+          <table class="table table-bordered">
+            <thead>
+              <tr>
+                <th>Technology</th>
+                <th>Used for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HTML5</td>
+                <td>Page structure and content</td>
+              </tr>
+              <tr>
+                <td>CSS3</td>
+                <td>Brand colors, quiz option states</td>
+              </tr>
+              <tr>
+                <td>Bootstrap 5</td>
+                <td>
+                  Navbar, grid, cards, buttons, forms, modals, alerts, progress
+                  bars
+                </td>
+              </tr>
+              <tr>
+                <td>JavaScript &amp; jQuery</td>
+                <td>Quiz, timer, scoring, form validation, show/hide notes</td>
+              </tr>
+              <tr>
+                <td>LocalStorage</td>
+                <td>Saves best scores. No server or database needed.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="my-4">
+        <h2 class="h4">Meet Group Aish Shibal</h2>
+        <div class="row g-3 text-center">
+          <div class="col-6 col-md-3">
+            <div class="card p-3">
+              <img
+                src="images/ryana.jpg"
+                alt=""
+                width="80"
+                height="80"
+                class="mx-auto"
+              />
+              <h3 class="h6 mt-2">Ryana Aira S. Castro</h3>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="card p-3">
+              <img
+                src="images/rhienelle.png"
+                alt=""
+                width="80"
+                height="80"
+                class="mx-auto"
+              />
+              <h3 class="h6 mt-2">Rhienelle R. Dulaca</h3>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="card p-3">
+              <img
+                src="images/dhames.jpg"
+                alt=""
+                width="80"
+                height="80"
+                class="mx-auto"
+              />
+              <h3 class="h6 mt-2">Dhames Aleck Gabuya</h3>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="card p-3">
+              <img
+                src="images/nins.png"
+                alt=""
+                width="80"
+                height="80"
+                class="mx-auto"
+              />
+              <h3 class="h6 mt-2">Jan Nino Jesus T. Melendres</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="my-4">
+        <h2 class="h4">References</h2>
+        <ol class="small">
+          <li>
+            Giray, L., Nemeño, J., Braganza, J., Lucero, S. M., &amp; Bacarra,
+            R. (2024). A survey on digital device engagement, digital stress,
+            and coping strategies among college students in the Philippines.
+            <em>International Journal of Adolescence and Youth, 29</em>(1).
+            <a
+              href="https://doi.org/10.1080/02673843.2024.2371413"
+              target="_blank"
+              rel="noopener"
+              >https://doi.org/10.1080/02673843.2024.2371413</a
+            >
+          </li>
+          <li>
+            Mao, W., Cui, Y., Chiu, M. M., &amp; Lei, H. (2022). Effects of
+            game-based learning on students' critical thinking: A meta-analysis.
+            <em>Review of Educational Research</em>.
+            <a
+              href="https://doi.org/10.1177/07356331211007098"
+              target="_blank"
+              rel="noopener"
+              >https://doi.org/10.1177/07356331211007098</a
+            >
+          </li>
+          <li>
+            Meltwater &amp; We Are Social. (2025).
+            <em>Digital 2025: The Philippines</em>. DataReportal.
+            <a
+              href="https://datareportal.com/reports/digital-2025-philippines"
+              target="_blank"
+              rel="noopener"
+              >https://datareportal.com/reports/digital-2025-philippines</a
+            >
+          </li>
+          <li>
+            Pastötter, B., &amp; Bäuml, K.-H. T. (2014). Retrieval practice
+            enhances new learning: The forward effect of testing.
+            <em>Frontiers in Psychology, 5</em>, Article 286.
+            <a
+              href="https://doi.org/10.3389/fpsyg.2014.00286"
+              target="_blank"
+              rel="noopener"
+              >https://doi.org/10.3389/fpsyg.2014.00286</a
+            >
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer class="text-center py-4">
+      <p class="mb-1">&copy; 2026 BrainBuzz | Group Aish Shibal | CIT16233Z</p>
+      <p class="mb-0">
+        <a href="index.html">Home</a> | <a href="quiz.html">Play Quiz</a> |
+        <a href="about.html">About</a> | <a href="contact.html">Contact</a>
+      </p>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
